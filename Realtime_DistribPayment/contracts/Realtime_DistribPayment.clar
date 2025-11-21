@@ -175,7 +175,6 @@
         state
     )
 )
-
 ;; Batch add recipients for initial setup
 (define-public (batch-add-recipients (recipient-shares (list 10 {recipient: principal, share: uint})))
     (begin
