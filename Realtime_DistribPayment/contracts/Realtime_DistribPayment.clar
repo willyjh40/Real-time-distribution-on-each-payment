@@ -165,7 +165,6 @@
         (ok true)
     )
 )
-
 ;; Fold helper for distribution
 (define-private (distribute-to-all-helper (index uint) (state {amount: uint, success: bool}))
     (if (and (get success state) (< index (var-get recipient-count)))
