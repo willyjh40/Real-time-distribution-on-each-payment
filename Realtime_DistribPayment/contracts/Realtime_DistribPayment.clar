@@ -146,7 +146,6 @@
         )
     )
 )
-
 ;; Public payment function - accepts payment and distributes immediately
 (define-public (make-payment (amount uint))
     (begin
