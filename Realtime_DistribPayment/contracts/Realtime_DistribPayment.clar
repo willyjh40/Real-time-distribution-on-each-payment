@@ -104,7 +104,6 @@
 (define-private (transfer-to-recipient (recipient principal) (amount uint))
     (stx-transfer? amount tx-sender recipient)
 )
-
 ;; Single recipient distribution
 (define-private (distribute-to-one (index uint) (total-amount uint))
     (let
