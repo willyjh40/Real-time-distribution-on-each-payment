@@ -85,7 +85,6 @@
         (ok true)
     )
 )
-
 (define-public (remove-recipient (recipient principal))
     (let
         (
